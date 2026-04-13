@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0A0A0A;
+  --color-primary-dark: #000000;
+  --color-accent: #7C3AED;
+  --color-accent-hover: #6C2BD9;
+  --color-card: #121212;
+  --color-card-hover: #1A1A1A;
+  --color-support: #888888;
+  --color-white: #FFFFFF;
+
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Syne", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-white bg-primary antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold text-white;
+  }
+}
